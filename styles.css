@@ -310,17 +310,6 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   letter-spacing: 0;
   color: var(--concrete);
 }
-.chapter__count {
-  display: block;
-  margin-top: 0.55rem;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  line-height: 1.4;
-  letter-spacing: 0;
-  color: var(--concrete);
-  font-variant-numeric: tabular-nums;
-}
-.chapter__sub + .chapter__count { margin-top: 0.35rem; }
 
 .prose > :first-child { margin-top: 0; }
 .prose > :last-child { margin-bottom: 0; }
