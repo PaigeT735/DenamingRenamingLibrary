@@ -526,12 +526,6 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 .terms__a dd { margin: 0; }
 
 .signed { margin-top: 3.5rem; }
-.signed__label {
-  margin: 0 0 1.4rem;
-  font-family: var(--sans);
-  font-size: 0.9375rem;
-  color: var(--concrete);
-}
 .signed__list {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
