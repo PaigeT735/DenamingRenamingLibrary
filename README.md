@@ -16,7 +16,7 @@ A static site with no build step: open `index.html` in a browser, or serve the f
 
 ## Adding the essay
 
-The essay text is in `index.html`, inside each section's `<div class="prose">`. The Introduction and Conclusion still hold a short "will be added here" note; replace that `<p class="pending">` with the text. A comment above the first section lists the building blocks (opening paragraph, subheading, pull quote, highlighted statement, source quotation, in-text citation).
+The essay text is in `index.html`, inside each section's `<div class="prose">`. The Conclusion still holds a short "will be added here" note; replace that `<p class="pending">` with the text. The AI disclosure is the last section, `id="ai-disclosure"`. A comment above the first section lists the building blocks (opening paragraph, subheading, pull quote, highlighted statement, source quotation, in-text citation).
 
 Figures are `<figure class="figure">` blocks inside the essay sections, numbered Figure 1 to 6. To swap a picture, replace the file in `assets/` (keep the name, or update the `src`, `width` and `height`). Figure 3 is the Schein culture diagram, drawn in SVG so it matches the site's colours. If you add photos you did not take, credit them in the caption.
 

@@ -94,7 +94,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 
 .nav__list {
   display: flex;
-  gap: clamp(1.1rem, 2.2vw, 2.1rem);
+  gap: clamp(1rem, 1.9vw, 1.9rem);
   height: 100%;
   width: fit-content;
   max-width: 100%;
@@ -294,6 +294,15 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   color: var(--blue-deep);
   text-wrap: balance;
 }
+.chapter__sub {
+  display: block;
+  margin-top: 0.7rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--concrete);
+}
 
 .prose > :first-child { margin-top: 0; }
 .prose > :last-child { margin-bottom: 0; }
@@ -433,6 +442,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 .band { border-top: 1px solid var(--rule); }
 .band--stone { background: var(--stone); }
 .band--mist { background: var(--mist); border-top-color: var(--rule-blue); }
+.band--cream { background: var(--cream); border-top-color: var(--rule); }
 
 .band__inner {
   max-width: var(--page);
