@@ -13,6 +13,20 @@
     .map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); })
     .filter(Boolean);
 
+  // Word counts: essay paragraphs only (no headings, captions, pull quotes or references).
+  var total = 0;
+  Array.prototype.forEach.call(document.querySelectorAll(".chapter"), function (sec) {
+    var n = 0;
+    Array.prototype.forEach.call(sec.querySelectorAll(".prose > p:not(.pending)"), function (p) {
+      n += p.textContent.trim().split(/\s+/).filter(Boolean).length;
+    });
+    total += n;
+    var label = sec.querySelector(".chapter__count");
+    if (label) label.textContent = n.toLocaleString("en-IE") + " words";
+  });
+  var totalEl = document.querySelector(".js-total");
+  if (totalEl) totalEl.textContent = total.toLocaleString("en-IE");
+
   var current = -1;
   var ticking = false;
 
