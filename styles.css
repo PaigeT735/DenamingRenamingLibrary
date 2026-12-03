@@ -189,12 +189,16 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   padding: calc(var(--nav-h) + 3rem) var(--gutter) clamp(4.5rem, 10vh, 7rem);
 }
 
+/* A soft shadow behind the banner text lifts it off the photograph; the background itself is unchanged. */
+.hero__inner,
+.hero__foot { text-shadow: 0 1px 2px rgba(8, 18, 36, 0.6), 0 0 22px rgba(8, 18, 36, 0.45); }
+
 .hero__place {
   margin: 0 0 1.4rem;
   font-family: var(--sans);
   font-size: 1rem;
   font-weight: 500;
-  color: rgba(251, 249, 243, 0.8);
+  color: rgba(251, 249, 243, 0.96);
 }
 
 .hero__title {
@@ -215,14 +219,14 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   font-size: clamp(1.15rem, 2vw, 1.5rem);
   font-weight: 500;
   line-height: 1.3;
-  color: rgba(251, 249, 243, 0.92);
+  color: var(--white);
 }
 .hero__info {
   width: fit-content;
   max-width: 100%;
   margin: clamp(2.5rem, 6vh, 4rem) 0 0;
   padding: 1.3rem 0 0;
-  border-top: 1px solid rgba(251, 249, 243, 0.22);
+  border-top: 1px solid rgba(251, 249, 243, 0.4);
   font-family: var(--sans);
 }
 .hero__people,
@@ -239,11 +243,12 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   gap: 0.1rem;
   font-size: clamp(0.95rem, 1.4vw, 1.0625rem);
   line-height: 1.4;
-  color: rgba(251, 249, 243, 0.92);
+  color: var(--white);
+  font-weight: 500;
 }
 .hero__id {
   font-size: 0.8125rem;
-  color: rgba(251, 249, 243, 0.58);
+  color: rgba(251, 249, 243, 0.86);
   font-variant-numeric: tabular-nums;
 }
 .hero__meta {
@@ -251,9 +256,9 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   grid-template-columns: repeat(3, max-content);
   gap: 0.3rem clamp(1.75rem, 3.5vw, 3rem);
   margin-top: 1.5rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   line-height: 1.5;
-  color: rgba(251, 249, 243, 0.66);
+  color: rgba(251, 249, 243, 0.9);
 }
 
 .hero__foot {
@@ -270,7 +275,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   font-family: var(--sans);
   font-size: 0.75rem;
   line-height: 1.4;
-  color: rgba(251, 249, 243, 0.62);
+  color: rgba(251, 249, 243, 0.85);
 }
 .hero__foot a,
 .foot a { text-decoration-color: rgba(251, 249, 243, 0.4); }
