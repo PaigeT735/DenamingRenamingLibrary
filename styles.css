@@ -439,6 +439,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 .figure--wide > .figure__row,
 .figure--wide > .figure__under { width: 90%; }
 .figure--wide > .figure__under { margin-left: 5%; }
+.figure--exhibit > .figure__row { width: 81%; }
 .figure .figure__under { display: block; width: 50.4%; height: auto; margin: 0.6rem 0 0 19.8%; }
 
 /* ---------- References ---------- */
