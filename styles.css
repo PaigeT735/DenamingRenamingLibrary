@@ -435,11 +435,11 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 .decl .refs__sub { margin-top: 2.6rem; }
 .decl .refs__sub--first, .refs__sub--first { margin-top: 0; }
 
-/* Larger figures reach into the right-hand margin on wide screens. */
-@media (min-width: 62.01rem) {
-  .figure--wide { width: calc(100% + clamp(2rem, 6vw, 6rem)); max-width: calc(100vw - 2 * var(--gutter)); }
-}
-.figure .figure__under { display: block; width: 52%; height: auto; margin: 0.6rem auto 0; }
+.figure--wide .figure__row { gap: 0.4rem; }
+.figure--wide > .figure__row,
+.figure--wide > .figure__under { width: 90%; }
+.figure--wide > .figure__under { margin-left: 5%; }
+.figure .figure__under { display: block; width: 50.4%; height: auto; margin: 0.6rem 0 0 19.8%; }
 
 /* ---------- References ---------- */
 
