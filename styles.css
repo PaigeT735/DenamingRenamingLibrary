@@ -437,7 +437,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 
 /* Larger figures reach into the right-hand margin on wide screens. */
 @media (min-width: 62.01rem) {
-  .figure--wide { width: calc(100% + clamp(4rem, 12vw, 12rem)); max-width: calc(100vw - 2 * var(--gutter)); }
+  .figure--wide { width: calc(100% + clamp(2rem, 6vw, 6rem)); max-width: calc(100vw - 2 * var(--gutter)); }
 }
 .figure .figure__under { display: block; width: 52%; height: auto; margin: 0.6rem auto 0; }
 
