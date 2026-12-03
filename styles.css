@@ -302,8 +302,8 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 /* Pictures keep their current size. */
 .prose > .figure,
 .prose > .figure-duo { max-width: var(--measure); margin-left: auto; margin-right: auto; }
-.prose > .figure--wide { max-width: calc(var(--measure) * 0.9); }
-.prose > .figure--exhibit { max-width: calc(var(--measure) * 0.81); }
+.prose > .figure--wide { max-width: calc(var(--measure) * 0.99); }
+.prose > .figure--exhibit { max-width: calc(var(--measure) * 0.89); }
 
 .chapter__title {
   position: sticky;
