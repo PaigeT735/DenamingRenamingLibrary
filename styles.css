@@ -209,31 +209,12 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 }
 
 .hero__authors {
-  margin: 1.8rem 0 0;
+  margin: 1.4rem 0 0;
   max-width: 44rem;
   font-family: var(--sans);
   font-size: clamp(0.95rem, 1.5vw, 1.0625rem);
   line-height: 1.6;
   color: rgba(251, 249, 243, 0.9);
-}
-.hero__people {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 1.6rem;
-  margin: 1.8rem 0 0;
-  padding: 0;
-  max-width: 52rem;
-  list-style: none;
-  font-family: var(--sans);
-  font-size: clamp(0.95rem, 1.5vw, 1.0625rem);
-  line-height: 1.6;
-  color: rgba(251, 249, 243, 0.9);
-}
-.hero__id {
-  margin-left: 0.3rem;
-  font-size: 0.8125rem;
-  color: rgba(251, 249, 243, 0.62);
-  font-variant-numeric: tabular-nums;
 }
 .hero__sub {
   margin: 1.1rem 0 0;
@@ -245,17 +226,19 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   color: rgba(251, 249, 243, 0.92);
 }
 .hero__meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 1.6rem;
-  margin: 1.1rem 0 0;
-  padding: 0;
-  max-width: 48rem;
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  gap: 0.45rem 3rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 2.4rem 0 0;
+  padding: 1.1rem 0 0;
+  border-top: 1px solid rgba(251, 249, 243, 0.22);
   list-style: none;
   font-family: var(--sans);
   font-size: 0.8125rem;
   line-height: 1.5;
-  color: rgba(251, 249, 243, 0.68);
+  color: rgba(251, 249, 243, 0.72);
 }
 
 .hero__foot {
@@ -610,6 +593,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   }
 
 @media (max-width: 44rem) {
+  .hero__meta { grid-template-columns: minmax(0, 1fr); gap: 0.3rem; margin-top: 1.8rem; }
   body { font-size: 1.0625rem; line-height: 1.68; }
   .prose p { hyphens: auto; }
   .hero__photo { object-position: 30% 50%; }
