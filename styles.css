@@ -186,7 +186,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   width: 100%;
   max-width: var(--page);
   margin: 0 auto;
-  padding: calc(var(--nav-h) + 3rem) var(--gutter) clamp(4.5rem, 10vh, 7rem);
+  padding: calc(var(--nav-h) + 3rem) var(--gutter) clamp(3.5rem, 7.5vh, 5rem);
 }
 
 /* A soft shadow behind the banner text lifts it off the photograph; the background itself is unchanged. */
@@ -224,7 +224,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 .hero__info {
   width: fit-content;
   max-width: 100%;
-  margin: clamp(2.5rem, 6vh, 4rem) 0 0;
+  margin: clamp(3rem, 8vh, 5rem) 0 0;
   padding: 1.3rem 0 0;
   border-top: 1px solid rgba(251, 249, 243, 0.4);
   font-family: var(--sans);
