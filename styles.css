@@ -292,12 +292,16 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 
 .chapter__inner {
   display: grid;
-  grid-template-columns: var(--rail) minmax(0, var(--measure));
+  /* The essay text runs a little wider to the right; the left edge stays where it was. */
+  grid-template-columns: var(--rail) minmax(0, calc(var(--measure) + 7rem));
   column-gap: clamp(2rem, 6vw, 5.5rem);
-  max-width: var(--page);
-  margin: 0 auto;
+  max-width: calc(var(--page) + 7rem);
+  margin: 0 auto 0 max(0px, calc((100% - var(--page)) / 2));
   padding: clamp(4rem, 9vw, 7.5rem) var(--gutter);
 }
+/* Pictures keep their current size. */
+.prose > .figure,
+.prose > .figure-duo { max-width: var(--measure); }
 
 .chapter__title {
   position: sticky;
@@ -614,7 +618,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 /* ---------- Smaller screens ---------- */
 
 @media (max-width: 62rem) {
-  .chapter__inner { grid-template-columns: minmax(0, var(--measure)); justify-content: center; }
+  .chapter__inner { grid-template-columns: minmax(0, calc(var(--measure) + 7rem)); justify-content: center; margin: 0 auto; max-width: var(--page); }
   .chapter__title { position: static; margin-bottom: 1.75rem; }
   .pull { margin-left: 0; padding-left: 1.4rem; }
   }
