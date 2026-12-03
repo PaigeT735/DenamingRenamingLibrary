@@ -241,13 +241,13 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   display: flex;
   flex-direction: column;
   gap: 0.1rem;
-  font-size: clamp(0.875rem, 1.2vw, 0.9375rem);
+  font-size: clamp(0.8125rem, 1.1vw, 0.875rem);
   line-height: 1.4;
   color: var(--white);
   font-weight: 500;
 }
 .hero__id {
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
   color: rgba(251, 249, 243, 0.86);
   font-variant-numeric: tabular-nums;
 }
@@ -256,7 +256,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   grid-template-columns: repeat(3, max-content);
   gap: 0.3rem clamp(1.75rem, 3.5vw, 3rem);
   margin-top: 1.2rem;
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
   line-height: 1.5;
   color: rgba(251, 249, 243, 0.9);
 }
