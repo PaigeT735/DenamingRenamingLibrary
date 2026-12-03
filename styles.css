@@ -186,7 +186,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   width: 100%;
   max-width: var(--page);
   margin: 0 auto;
-  padding: calc(var(--nav-h) + 3rem) var(--gutter) clamp(3.5rem, 7.5vh, 5rem);
+  padding: calc(var(--nav-h) + 3rem) var(--gutter) clamp(2.75rem, 5vh, 3.5rem);
 }
 
 /* A soft shadow behind the banner text lifts it off the photograph; the background itself is unchanged. */
@@ -224,8 +224,8 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
 .hero__info {
   width: fit-content;
   max-width: 100%;
-  margin: clamp(3rem, 8vh, 5rem) 0 0;
-  padding: 1.3rem 0 0;
+  margin: clamp(3.5rem, 10vh, 6.5rem) 0 0;
+  padding: 1.1rem 0 0;
   border-top: 1px solid rgba(251, 249, 243, 0.4);
   font-family: var(--sans);
 }
@@ -241,13 +241,13 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   display: flex;
   flex-direction: column;
   gap: 0.1rem;
-  font-size: clamp(0.95rem, 1.4vw, 1.0625rem);
+  font-size: clamp(0.875rem, 1.2vw, 0.9375rem);
   line-height: 1.4;
   color: var(--white);
   font-weight: 500;
 }
 .hero__id {
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
   color: rgba(251, 249, 243, 0.86);
   font-variant-numeric: tabular-nums;
 }
@@ -255,8 +255,8 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   display: grid;
   grid-template-columns: repeat(3, max-content);
   gap: 0.3rem clamp(1.75rem, 3.5vw, 3rem);
-  margin-top: 1.5rem;
-  font-size: 0.875rem;
+  margin-top: 1.2rem;
+  font-size: 0.8125rem;
   line-height: 1.5;
   color: rgba(251, 249, 243, 0.9);
 }
@@ -619,7 +619,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   body { font-size: 1.0625rem; line-height: 1.68; }
   .prose p { hyphens: auto; }
   .hero__photo { object-position: 30% 50%; }
-  .hero__inner { padding-bottom: 7.5rem; }
+  .hero__inner { padding-bottom: 4.25rem; }
   .contract__head { grid-template-columns: minmax(0, 1fr); }
   .terms__a > div { grid-template-columns: minmax(0, 1fr); }
   /* On phones each person becomes one block: name and number, then email. */
