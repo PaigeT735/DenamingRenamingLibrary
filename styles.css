@@ -208,14 +208,6 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   text-wrap: balance;
 }
 
-.hero__authors {
-  margin: 1.4rem 0 0;
-  max-width: 44rem;
-  font-family: var(--sans);
-  font-size: clamp(0.95rem, 1.5vw, 1.0625rem);
-  line-height: 1.6;
-  color: rgba(251, 249, 243, 0.9);
-}
 .hero__sub {
   margin: 1.1rem 0 0;
   max-width: 40rem;
@@ -225,21 +217,28 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   line-height: 1.3;
   color: rgba(251, 249, 243, 0.92);
 }
-.hero__meta {
+.hero__info {
   display: grid;
-  grid-template-columns: repeat(3, max-content);
-  gap: 0.45rem 3rem;
+  grid-template-columns: max-content max-content;
+  gap: 1.4rem clamp(3rem, 8vw, 7rem);
   width: fit-content;
   max-width: 100%;
-  margin: 2.4rem 0 0;
-  padding: 1.1rem 0 0;
+  margin: clamp(2.75rem, 7vh, 4.5rem) 0 0;
+  padding: 1.2rem 0 0;
   border-top: 1px solid rgba(251, 249, 243, 0.22);
-  list-style: none;
   font-family: var(--sans);
-  font-size: 0.8125rem;
-  line-height: 1.5;
-  color: rgba(251, 249, 243, 0.72);
+  font-size: 0.875rem;
+  line-height: 1.8;
 }
+.hero__people,
+.hero__meta { margin: 0; padding: 0; list-style: none; }
+.hero__people li {
+  display: grid;
+  grid-template-columns: 9.5rem auto;
+  color: rgba(251, 249, 243, 0.9);
+}
+.hero__id { color: rgba(251, 249, 243, 0.58); font-variant-numeric: tabular-nums; }
+.hero__meta { color: rgba(251, 249, 243, 0.7); }
 
 .hero__foot {
   position: absolute;
@@ -593,7 +592,7 @@ a:hover { color: var(--blue-deep); text-decoration-color: currentColor; }
   }
 
 @media (max-width: 44rem) {
-  .hero__meta { grid-template-columns: minmax(0, 1fr); gap: 0.3rem; margin-top: 1.8rem; }
+  .hero__info { grid-template-columns: minmax(0, 1fr); width: auto; margin-top: 2rem; font-size: 0.8125rem; }
   body { font-size: 1.0625rem; line-height: 1.68; }
   .prose p { hyphens: auto; }
   .hero__photo { object-position: 30% 50%; }
